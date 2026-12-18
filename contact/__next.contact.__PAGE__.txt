@@ -1,27 +1,27 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/1yrcgd6t1h2y6.js"
-4:I[39756,["$3"],"default"]
-5:I[37457,["$3"],"default"]
-a:"/_next/static/chunks/2ov5l4gohrtd3.js"
-b:I[17683,["$3","$a"],"default"]
-c:I[97367,["$3"],"OutletBoundary"]
-d:"$Sreact.suspense"
-10:"ViewportBoundary"
-11:I[97367,["$3"],"$10"]
-12:"MetadataBoundary"
-13:I[97367,["$3"],"$12"]
-14:I[27201,["$3"],"IconMark"]
-7:X
-7:C
+3:"/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/_next/static/chunks/2nwy0vqqzozwc.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/_next/static/chunks/1um3d2-vy6x53.js"
+c:I[17683,["$3","$4","$b"],"default"]
+d:I[97367,["$3","$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:I[27201,["$3","$4"],"IconMark"]
 8:X
-9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell page-content","children":[["$","header",null,{"className":"page-intro","children":["$","h1",null,{"children":"Contact"}]}],["$","$Lb",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2ov5l4gohrtd3.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
-1:[["children",{"s":"contact","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact | Tawsif"}],["$","meta","1",{"name":"description","content":"Contact Mohammad Sydul Hasan Tawsif about research opportunities in reliable AI, LLMs, agentic systems, and resource-constrained computing."}],["$","meta","2",{"name":"author","content":"Mohammad Sydul Hasan Tawsif"}],["$","meta","3",{"name":"creator","content":"Mohammad Sydul Hasan Tawsif"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://tawsif76.github.io/contact/"}],["$","meta","6",{"name":"google-site-verification","content":"google96740bd888c49d13"}],["$","meta","7",{"name":"google-site-verification","content":"UHKbGx9c4RScFMYFIyI9FzqmL8qUeGn0qGnlQT3HyOc"}],["$","meta","8",{"property":"og:title","content":"Contact"}],["$","meta","9",{"property":"og:description","content":"Contact Mohammad Sydul Hasan Tawsif about research opportunities in reliable AI, LLMs, agentic systems, and resource-constrained computing."}],["$","meta","10",{"property":"og:url","content":"https://tawsif76.github.io/contact/"}],["$","meta","11",{"property":"og:site_name","content":"Tawsif · Research & Engineering"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://tawsif76.github.io/images/profile.webp"}],["$","meta","14",{"property":"og:image:alt","content":"Contact"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary"}],["$","meta","17",{"name":"twitter:title","content":"Contact"}],["$","meta","18",{"name":"twitter:description","content":"Contact Mohammad Sydul Hasan Tawsif about research opportunities in reliable AI, LLMs, agentic systems, and resource-constrained computing."}],["$","meta","19",{"name":"twitter:image","content":"https://tawsif76.github.io/images/profile.webp"}],["$","link","20",{"rel":"icon","href":"/favicon.ico?favicon.22gxatso2phzo.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","21",{"rel":"icon","href":"/icon.png?icon.2-5_1m0l35dnj.png","sizes":"512x512","type":"image/png"}],["$","$L14","22",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"vZqfh8KSDpaxl7vbACoPE"}
-e:null
-17:true
-8:300
 8:C
-16:0
-6:"$undefined"
-15:"$undefined"
-f:"$undefined"
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell page-content","children":[["$","header",null,{"className":"page-intro","children":["$","h1",null,{"children":"Contact"}]}],["$","$Lc",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1um3d2-vy6x53.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+1:[["children",{"s":"contact","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact | Tawsif"}],["$","meta","1",{"name":"description","content":"Contact Mohammad Sydul Hasan Tawsif about research opportunities in reliable AI, LLMs, agentic systems, and resource-constrained computing."}],["$","meta","2",{"name":"author","content":"Mohammad Sydul Hasan Tawsif"}],["$","meta","3",{"name":"creator","content":"Mohammad Sydul Hasan Tawsif"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://tawsif76.github.io/contact/"}],["$","meta","6",{"name":"google-site-verification","content":"google96740bd888c49d13"}],["$","meta","7",{"name":"google-site-verification","content":"UHKbGx9c4RScFMYFIyI9FzqmL8qUeGn0qGnlQT3HyOc"}],["$","meta","8",{"property":"og:title","content":"Contact"}],["$","meta","9",{"property":"og:description","content":"Contact Mohammad Sydul Hasan Tawsif about research opportunities in reliable AI, LLMs, agentic systems, and resource-constrained computing."}],["$","meta","10",{"property":"og:url","content":"https://tawsif76.github.io/contact/"}],["$","meta","11",{"property":"og:site_name","content":"Tawsif · Research & Engineering"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://tawsif76.github.io/images/profile.webp"}],["$","meta","14",{"property":"og:image:alt","content":"Contact"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary"}],["$","meta","17",{"name":"twitter:title","content":"Contact"}],["$","meta","18",{"name":"twitter:description","content":"Contact Mohammad Sydul Hasan Tawsif about research opportunities in reliable AI, LLMs, agentic systems, and resource-constrained computing."}],["$","meta","19",{"name":"twitter:image","content":"https://tawsif76.github.io/images/profile.webp"}],["$","link","20",{"rel":"icon","href":"/favicon.ico?favicon.22gxatso2phzo.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","21",{"rel":"icon","href":"/icon.png?icon.2-5_1m0l35dnj.png","sizes":"512x512","type":"image/png"}],["$","$L15","22",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$9"}},"u":"$@17","b":"_NHOMeyLpeMjqx3VjwTzO"}
+f:null
+17:true
+9:300
+9:C
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
